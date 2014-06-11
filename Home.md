@@ -1,1 +1,2 @@
-- [simple install](./Catalyst をインストールする)
+- [Catalyst をインストールする](./Catalyst をインストールする)
+- [スケルトンを作成する](./スケルトンを作成する)
