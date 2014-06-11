@@ -1,2 +1,1 @@
-
-- [simlpe install](./Catalyst をインストールする)
+- [simple install](./Catalyst をインストールする)
