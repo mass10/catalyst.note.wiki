@@ -71,6 +71,12 @@ cpan の環境変数 prerequisites_policy を follow に変更します。これ
     cpan[*]> o conf prerequisites_policy ask
     cpan[*]> o conf commit
 
+ついでに build_requires_install_policy も yes に変更。
+
+```
+cpan[*]> o conf build_requires_install_policy yes
+cpan[*]> o conf commit
+```
 
 
 
